@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-label="Boarding pass for recruiters: Ibrahim Bahaly, full-stack developer based in Indonesia, 2+ years, Laravel, Go, Vue, Next.js, open to full-time and freelance">
+<title>Boarding pass for recruiters: Ibrahim Bahaly, full-stack developer based in Indonesia, 2+ years, Laravel, Go, Vue, Next.js, open to full-time and freelance</title>
+<style>
+.k{font:600 11px ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace;fill:#656D76;letter-spacing:2px}
+.v{font:600 19px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;fill:#1F2328}
+.vb{font:800 38px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;fill:#1F2328;letter-spacing:-1px}
+.code{font:800 54px ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace;fill:#1F2328;letter-spacing:-1px}
+.rise{animation:rise .6s ease-out both}@keyframes rise{from{opacity:0;transform:translateY(8px)}}
+.bars{animation:scan 1s 1s steps(24,end) both}@keyframes scan{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+.stamp{animation:stamp .5s 1.6s cubic-bezier(.3,1.5,.5,1) both;transform-box:fill-box;transform-origin:center}
+@keyframes stamp{from{opacity:0;transform:rotate(-8deg) scale(2.2)}to{opacity:1;transform:rotate(-8deg) scale(1)}}
+.shine{transform:translateX(-400px);animation:shine 6s 2.4s ease-in-out infinite}@keyframes shine{0%{transform:translateX(-400px)}40%,100%{transform:translateX(1400px)}}
+.plane{animation:fly 3s 1s ease-in-out infinite alternate}@keyframes fly{to{transform:translateX(14px)}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<defs>
+  <clipPath id="tkt"><path d="M58 30 H844 a16 16 0 0 0 32 0 H1142 a18 18 0 0 1 18 18 V352 a18 18 0 0 1 -18 18 H876 a16 16 0 0 0 -32 0 H58 a18 18 0 0 1 -18 -18 V48 a18 18 0 0 1 18 -18 Z"/></clipPath>
+  <linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".09"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+</defs>
+<path d="M58 30 H844 a16 16 0 0 0 32 0 H1142 a18 18 0 0 1 18 18 V352 a18 18 0 0 1 -18 18 H876 a16 16 0 0 0 -32 0 H58 a18 18 0 0 1 -18 -18 V48 a18 18 0 0 1 18 -18 Z" fill="#F6F8FA" stroke="#D8DEE4" stroke-width="1.5"/>
+<g clip-path="url(#tkt)">
+  <rect x="0" y="30" width="1200" height="46" fill="#C77700"/>
+  <rect x="0" y="0" width="260" height="400" fill="url(#g)" class="shine"/>
+</g>
+<text x="70" y="60" style="font:800 15px ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace;fill:#F6F8FA;letter-spacing:3px">BOARDING PASS · LINE I</text>
+<text x="830" y="60" text-anchor="end" style="font:700 13px ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace;fill:#F6F8FA;letter-spacing:2px">FOR RECRUITERS</text>
+<text x="890" y="60" style="font:800 15px ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace;fill:#F6F8FA;letter-spacing:3px">STUB</text>
+<line x1="860" y1="50" x2="860" y2="350" stroke="#D8DEE4" stroke-width="2" stroke-dasharray="6 7"/>
+<g class="rise" style="animation-delay:0.2s"><text x="70" y="116" class="k">PASSENGER</text><text x="70" y="156" class="vb">Ibrahim Bahaly</text></g>
+<g class="rise" style="animation-delay:0.35s"><text x="70" y="214" class="k">ROLE</text><text x="70" y="240" class="v">Full-stack Developer</text></g>
+<g class="rise" style="animation-delay:0.45s"><text x="340" y="214" class="k">BASED IN</text><text x="340" y="240" class="v">Indonesia</text></g>
+<g class="rise" style="animation-delay:0.55s"><text x="560" y="214" class="k">EXPERIENCE</text><text x="560" y="240" class="v">2+ years</text></g>
+<g class="rise" style="animation-delay:0.65s"><text x="70" y="290" class="k">MAIN STACK</text><text x="70" y="316" class="v">Laravel · Go · Vue · Next.js</text></g>
+<g class="rise" style="animation-delay:0.75s"><text x="440" y="290" class="k">OPEN TO</text><text x="440" y="316" class="v">Full-time · Freelance</text></g>
+<g class="stamp"><rect x="620" y="100" width="190" height="56" rx="8" fill="none" stroke="#1A7F37" stroke-width="3.5"/>
+<text x="715" y="137" text-anchor="middle" style="font:900 21px ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace;fill:#1A7F37;letter-spacing:2px">OPEN TO WORK</text></g>
+<g class="rise" style="animation-delay:.4s">
+  <text x="904" y="126" class="k">FROM</text><text x="1116" y="126" text-anchor="end" class="k">TO</text>
+  <text x="904" y="182" class="code">IDE</text><text x="1116" y="182" text-anchor="end" class="code">PRD</text>
+  <g class="plane"><path d="M1000 162 h22 l-6 -6 m6 6 l-6 6" fill="none" stroke="#C77700" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="904" y="204" class="k">IDEA</text><text x="1116" y="204" text-anchor="end" class="k">PRODUCTION</text>
+  <text x="904" y="250" class="k">SEAT</text><text x="904" y="274" class="v">FS-01</text>
+  <text x="1116" y="250" text-anchor="end" class="k">GATE</text><text x="1116" y="274" text-anchor="end" class="v">Email ↓</text>
+</g>
+<g class="bars"><rect x="907" y="290" width="2" height="48" fill="#1F2328"/><rect x="911" y="290" width="3" height="48" fill="#1F2328"/><rect x="922" y="290" width="1" height="48" fill="#1F2328"/><rect x="925" y="290" width="2" height="48" fill="#1F2328"/><rect x="934" y="290" width="4" height="48" fill="#1F2328"/><rect x="940" y="290" width="1" height="48" fill="#1F2328"/><rect x="947" y="290" width="3" height="48" fill="#1F2328"/><rect x="952" y="290" width="4" height="48" fill="#1F2328"/><rect x="961" y="290" width="2" height="48" fill="#1F2328"/><rect x="965" y="290" width="3" height="48" fill="#1F2328"/><rect x="976" y="290" width="1" height="48" fill="#1F2328"/><rect x="979" y="290" width="2" height="48" fill="#1F2328"/><rect x="988" y="290" width="4" height="48" fill="#1F2328"/><rect x="994" y="290" width="1" height="48" fill="#1F2328"/><rect x="1001" y="290" width="3" height="48" fill="#1F2328"/><rect x="1006" y="290" width="4" height="48" fill="#1F2328"/><rect x="1015" y="290" width="2" height="48" fill="#1F2328"/><rect x="1019" y="290" width="3" height="48" fill="#1F2328"/><rect x="1030" y="290" width="1" height="48" fill="#1F2328"/><rect x="1033" y="290" width="2" height="48" fill="#1F2328"/><rect x="1042" y="290" width="4" height="48" fill="#1F2328"/><rect x="1048" y="290" width="1" height="48" fill="#1F2328"/><rect x="1055" y="290" width="3" height="48" fill="#1F2328"/><rect x="1060" y="290" width="4" height="48" fill="#1F2328"/><rect x="1069" y="290" width="2" height="48" fill="#1F2328"/><rect x="1073" y="290" width="3" height="48" fill="#1F2328"/><rect x="1084" y="290" width="1" height="48" fill="#1F2328"/><rect x="1087" y="290" width="2" height="48" fill="#1F2328"/><rect x="1096" y="290" width="4" height="48" fill="#1F2328"/><rect x="1102" y="290" width="1" height="48" fill="#1F2328"/><rect x="1109" y="290" width="3" height="48" fill="#1F2328"/><rect x="1114" y="290" width="4" height="48" fill="#1F2328"/></g>
+</svg>

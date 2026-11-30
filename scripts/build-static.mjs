@@ -1,6 +1,7 @@
 // Generates the hand-made animated SVGs in assets/. Run: node scripts/build-static.mjs
 import { writeFileSync, mkdirSync } from 'node:fs';
 import { SANS, MONO, themes, esc, svg, reduced } from './theme.mjs';
+import { workflow, pass } from './extras.mjs';
 
 mkdirSync(new URL('../assets/', import.meta.url), { recursive: true });
 const out = (name, content) => writeFileSync(new URL(`../assets/${name}`, import.meta.url), content);
@@ -194,6 +195,8 @@ ${legend}`,
 for (const [name, t] of Object.entries(themes)) {
   out(`header-${name}.svg`, header(t));
   out(`routes-${name}.svg`, routes(t));
+  out(`workflow-${name}.svg`, workflow(t));
+  out(`pass-${name}.svg`, pass(t));
 }
 out('board.svg', board());
 console.log('static assets written');

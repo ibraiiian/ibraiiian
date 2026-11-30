@@ -5,11 +5,18 @@
   </picture>
 </a>
 
+<a href="mailto:ibrahim@digitech.id">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/pass-dark.svg">
+    <img alt="Boarding pass for recruiters: full-stack developer based in Indonesia, 2+ years, Laravel, Go, Vue, Next.js, open to full-time and freelance" src="assets/pass-light.svg" width="100%">
+  </picture>
+</a>
+
 <p>
-  <a href="https://instagram.com/ibrabahaly"><b>Instagram</b></a> ·
-  <a href="https://tiktok.com/@Ibrabramss"><b>TikTok</b></a> ·
-  <a href="mailto:ibrahim@digitech.id"><b>Email</b></a> ·
-  <a href="https://digitech-id.vercel.app"><b>DigiTech.id</b></a>
+  <b>Hiring?</b> The gate is my inbox: <a href="mailto:ibrahim@digitech.id"><b>ibrahim@digitech.id</b></a><br>
+  <a href="https://instagram.com/ibrabahaly">Instagram</a> ·
+  <a href="https://tiktok.com/@Ibrabramss">TikTok</a> ·
+  <a href="https://digitech-id.vercel.app">DigiTech.id</a>
 </p>
 
 <br>
@@ -73,6 +80,15 @@ A modular Go API for MRT stations and schedules, the project that gave this page
 </details>
 
 <br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/workflow-dark.svg">
+  <img alt="Workflow: brief, plan and build with Claude Code, test, then ship to Vercel" src="assets/workflow-light.svg" width="100%">
+</picture>
+
+<sub>I pair with <a href="https://claude.com/claude-code">Claude Code</a> for planning and building. I still read every diff, write the tests and own what ships.</sub>
+
+<br><br>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/routes-dark.svg">
