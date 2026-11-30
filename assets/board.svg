@@ -1,0 +1,570 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="568" viewBox="0 0 1200 568" role="img" aria-label="Departures board of selected projects: K-Mate, Tetra Engine, WiFi Attendance, IbraBrain, Jujurly Mood, MRT Schedules">
+<title>Departures board of selected projects: K-Mate, Tetra Engine, WiFi Attendance, IbraBrain, Jujurly Mood, MRT Schedules</title>
+<style>
+.f{font:700 19px ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace;fill:#FFB020;text-anchor:middle}
+.p1{opacity:0;animation:p1 .01s both}@keyframes p1{from{opacity:1}to{opacity:0}}
+.p2{opacity:0;animation:p2 .09s}@keyframes p2{0%,100%{opacity:1}}
+.fin{animation:fin .01s both}@keyframes fin{from{opacity:0}to{opacity:1}}
+.via{font:400 16px ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace;fill:#8B949E}
+.stat{font:700 16px ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace;letter-spacing:1.5px}
+.hd{font:600 12px ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace;fill:#6E7681;letter-spacing:2px}
+.blink{animation:blink 1.1s steps(2,start) infinite}@keyframes blink{50%{opacity:.2}}
+.tick{font:600 13px ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace;fill:#6E7681;letter-spacing:2px;animation:tick 28s linear infinite}
+@keyframes tick{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<defs><clipPath id="tk"><rect x="32" y="518" width="1136" height="30"/></clipPath></defs>
+<rect width="1200" height="568" rx="18" fill="#0B0E13"/>
+<rect x="1" y="1" width="1198" height="566" rx="17" fill="none" stroke="#21262D" stroke-width="2"/>
+<text x="40" y="64" style="font:800 30px ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace;fill:#FFB020;letter-spacing:3px">DEPARTURES</text>
+<text x="40" y="90" style="font:500 14px ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace;fill:#6E7681;letter-spacing:3px">KEBERANGKATAN · SELECTED PROJECTS</text>
+<text x="1160" y="64" text-anchor="end" style="font:700 22px ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace;fill:#E6EDF3;letter-spacing:2px">LINE I</text>
+<text x="1160" y="90" text-anchor="end" class="hd">GITHUB.COM/IBRAIIIAN</text>
+<text x="40" y="136" class="hd">LINE</text>
+<text x="110" y="136" class="hd">DESTINATION</text>
+<text x="440" y="136" class="hd">VIA</text>
+<text x="790" y="136" class="hd">PLAT</text>
+<text x="900" y="136" class="hd">STATUS</text>
+<line x1="32" y1="150" x2="1168" y2="150" stroke="#1C222B"/>
+<circle cx="62" cy="172" r="15" fill="#FFB020"/>
+<text x="62" y="177" text-anchor="middle" style="font:800 15px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;fill:#0B0E13">B</text>
+<rect x="110" y="157" width="17" height="30" rx="3" fill="#161B22"/>
+<line x1="110" y1="172" x2="127" y2="172" stroke="#05070A" stroke-width="1.2"/>
+<text x="118.5" y="178" class="f p1" style="animation-delay:0.40s">6</text>
+<text x="118.5" y="178" class="f p2" style="animation-delay:0.49s">7</text>
+<text x="118.5" y="178" class="f fin" style="animation-delay:0.58s">K</text>
+<rect x="129" y="157" width="17" height="30" rx="3" fill="#161B22"/>
+<line x1="129" y1="172" x2="146" y2="172" stroke="#05070A" stroke-width="1.2"/>
+<text x="137.5" y="178" class="f p1" style="animation-delay:0.44s">K</text>
+<text x="137.5" y="178" class="f p2" style="animation-delay:0.53s">9</text>
+<text x="137.5" y="178" class="f fin" style="animation-delay:0.61s">-</text>
+<rect x="148" y="157" width="17" height="30" rx="3" fill="#161B22"/>
+<line x1="148" y1="172" x2="165" y2="172" stroke="#05070A" stroke-width="1.2"/>
+<text x="156.5" y="178" class="f p1" style="animation-delay:0.47s">A</text>
+<text x="156.5" y="178" class="f p2" style="animation-delay:0.56s">N</text>
+<text x="156.5" y="178" class="f fin" style="animation-delay:0.65s">M</text>
+<rect x="167" y="157" width="17" height="30" rx="3" fill="#161B22"/>
+<line x1="167" y1="172" x2="184" y2="172" stroke="#05070A" stroke-width="1.2"/>
+<text x="175.5" y="178" class="f p1" style="animation-delay:0.51s">C</text>
+<text x="175.5" y="178" class="f p2" style="animation-delay:0.59s">D</text>
+<text x="175.5" y="178" class="f fin" style="animation-delay:0.69s">A</text>
+<rect x="186" y="157" width="17" height="30" rx="3" fill="#161B22"/>
+<line x1="186" y1="172" x2="203" y2="172" stroke="#05070A" stroke-width="1.2"/>
+<text x="194.5" y="178" class="f p1" style="animation-delay:0.54s">Q</text>
+<text x="194.5" y="178" class="f p2" style="animation-delay:0.63s">F</text>
+<text x="194.5" y="178" class="f fin" style="animation-delay:0.72s">T</text>
+<rect x="205" y="157" width="17" height="30" rx="3" fill="#161B22"/>
+<line x1="205" y1="172" x2="222" y2="172" stroke="#05070A" stroke-width="1.2"/>
+<text x="213.5" y="178" class="f p1" style="animation-delay:0.58s">G</text>
+<text x="213.5" y="178" class="f p2" style="animation-delay:0.67s">T</text>
+<text x="213.5" y="178" class="f fin" style="animation-delay:0.76s">E</text>
+<rect x="224" y="157" width="17" height="30" rx="3" fill="#161B22"/>
+<line x1="224" y1="172" x2="241" y2="172" stroke="#05070A" stroke-width="1.2"/>
+<text x="232.5" y="178" class="f p1" style="animation-delay:0.61s">I</text>
+<text x="232.5" y="178" class="f p2" style="animation-delay:0.70s">J</text>
+<text x="232.5" y="178" class="f fin" style="animation-delay:0.79s"></text>
+<rect x="243" y="157" width="17" height="30" rx="3" fill="#161B22"/>
+<line x1="243" y1="172" x2="260" y2="172" stroke="#05070A" stroke-width="1.2"/>
+<text x="251.5" y="178" class="f p1" style="animation-delay:0.65s">W</text>
+<text x="251.5" y="178" class="f p2" style="animation-delay:0.73s">L</text>
+<text x="251.5" y="178" class="f fin" style="animation-delay:0.82s"></text>
+<rect x="262" y="157" width="17" height="30" rx="3" fill="#161B22"/>
+<line x1="262" y1="172" x2="279" y2="172" stroke="#05070A" stroke-width="1.2"/>
+<text x="270.5" y="178" class="f p1" style="animation-delay:0.68s">M</text>
+<text x="270.5" y="178" class="f p2" style="animation-delay:0.77s">Z</text>
+<text x="270.5" y="178" class="f fin" style="animation-delay:0.86s"></text>
+<rect x="281" y="157" width="17" height="30" rx="3" fill="#161B22"/>
+<line x1="281" y1="172" x2="298" y2="172" stroke="#05070A" stroke-width="1.2"/>
+<text x="289.5" y="178" class="f p1" style="animation-delay:0.72s">O</text>
+<text x="289.5" y="178" class="f p2" style="animation-delay:0.81s">P</text>
+<text x="289.5" y="178" class="f fin" style="animation-delay:0.90s"></text>
+<rect x="300" y="157" width="17" height="30" rx="3" fill="#161B22"/>
+<line x1="300" y1="172" x2="317" y2="172" stroke="#05070A" stroke-width="1.2"/>
+<text x="308.5" y="178" class="f p1" style="animation-delay:0.75s">2</text>
+<text x="308.5" y="178" class="f p2" style="animation-delay:0.84s">R</text>
+<text x="308.5" y="178" class="f fin" style="animation-delay:0.93s"></text>
+<rect x="319" y="157" width="17" height="30" rx="3" fill="#161B22"/>
+<line x1="319" y1="172" x2="336" y2="172" stroke="#05070A" stroke-width="1.2"/>
+<text x="327.5" y="178" class="f p1" style="animation-delay:0.79s">S</text>
+<text x="327.5" y="178" class="f p2" style="animation-delay:0.88s">5</text>
+<text x="327.5" y="178" class="f fin" style="animation-delay:0.97s"></text>
+<rect x="338" y="157" width="17" height="30" rx="3" fill="#161B22"/>
+<line x1="338" y1="172" x2="355" y2="172" stroke="#05070A" stroke-width="1.2"/>
+<text x="346.5" y="178" class="f p1" style="animation-delay:0.82s">U</text>
+<text x="346.5" y="178" class="f p2" style="animation-delay:0.91s">V</text>
+<text x="346.5" y="178" class="f fin" style="animation-delay:1.00s"></text>
+<rect x="357" y="157" width="17" height="30" rx="3" fill="#161B22"/>
+<line x1="357" y1="172" x2="374" y2="172" stroke="#05070A" stroke-width="1.2"/>
+<text x="365.5" y="178" class="f p1" style="animation-delay:0.86s">8</text>
+<text x="365.5" y="178" class="f p2" style="animation-delay:0.95s">X</text>
+<text x="365.5" y="178" class="f fin" style="animation-delay:1.04s"></text>
+<rect x="376" y="157" width="17" height="30" rx="3" fill="#161B22"/>
+<line x1="376" y1="172" x2="393" y2="172" stroke="#05070A" stroke-width="1.2"/>
+<text x="384.5" y="178" class="f p1" style="animation-delay:0.89s">Y</text>
+<text x="384.5" y="178" class="f p2" style="animation-delay:0.98s">B</text>
+<text x="384.5" y="178" class="f fin" style="animation-delay:1.07s"></text>
+<rect x="395" y="157" width="17" height="30" rx="3" fill="#161B22"/>
+<line x1="395" y1="172" x2="412" y2="172" stroke="#05070A" stroke-width="1.2"/>
+<text x="403.5" y="178" class="f p1" style="animation-delay:0.93s">0</text>
+<text x="403.5" y="178" class="f p2" style="animation-delay:1.02s">1</text>
+<text x="403.5" y="178" class="f fin" style="animation-delay:1.10s"></text>
+<text x="440" y="178" class="via">Vue · Go · AI assistant</text>
+<rect x="790" y="157" width="17" height="30" rx="3" fill="#161B22"/>
+<line x1="790" y1="172" x2="807" y2="172" stroke="#05070A" stroke-width="1.2"/>
+<text x="798.5" y="178" class="f p1" style="animation-delay:0.70s">E</text>
+<text x="798.5" y="178" class="f p2" style="animation-delay:0.79s">3</text>
+<text x="798.5" y="178" class="f fin" style="animation-delay:0.88s">1</text>
+<text x="900" y="178" class="stat" fill="#3FB950">IN SERVICE</text>
+<line x1="32" y1="208" x2="1168" y2="208" stroke="#1C222B"/>
+<circle cx="62" cy="230" r="15" fill="#FFB020"/>
+<text x="62" y="235" text-anchor="middle" style="font:800 15px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;fill:#0B0E13">B</text>
+<rect x="110" y="215" width="17" height="30" rx="3" fill="#161B22"/>
+<line x1="110" y1="230" x2="127" y2="230" stroke="#05070A" stroke-width="1.2"/>
+<text x="118.5" y="236" class="f p1" style="animation-delay:0.62s">4</text>
+<text x="118.5" y="236" class="f p2" style="animation-delay:0.71s">H</text>
+<text x="118.5" y="236" class="f fin" style="animation-delay:0.80s">T</text>
+<rect x="129" y="215" width="17" height="30" rx="3" fill="#161B22"/>
+<line x1="129" y1="230" x2="146" y2="230" stroke="#05070A" stroke-width="1.2"/>
+<text x="137.5" y="236" class="f p1" style="animation-delay:0.66s">6</text>
+<text x="137.5" y="236" class="f p2" style="animation-delay:0.74s">7</text>
+<text x="137.5" y="236" class="f fin" style="animation-delay:0.83s">E</text>
+<rect x="148" y="215" width="17" height="30" rx="3" fill="#161B22"/>
+<line x1="148" y1="230" x2="165" y2="230" stroke="#05070A" stroke-width="1.2"/>
+<text x="156.5" y="236" class="f p1" style="animation-delay:0.69s">K</text>
+<text x="156.5" y="236" class="f p2" style="animation-delay:0.78s">9</text>
+<text x="156.5" y="236" class="f fin" style="animation-delay:0.87s">T</text>
+<rect x="167" y="215" width="17" height="30" rx="3" fill="#161B22"/>
+<line x1="167" y1="230" x2="184" y2="230" stroke="#05070A" stroke-width="1.2"/>
+<text x="175.5" y="236" class="f p1" style="animation-delay:0.72s">A</text>
+<text x="175.5" y="236" class="f p2" style="animation-delay:0.81s">N</text>
+<text x="175.5" y="236" class="f fin" style="animation-delay:0.91s">R</text>
+<rect x="186" y="215" width="17" height="30" rx="3" fill="#161B22"/>
+<line x1="186" y1="230" x2="203" y2="230" stroke="#05070A" stroke-width="1.2"/>
+<text x="194.5" y="236" class="f p1" style="animation-delay:0.76s">C</text>
+<text x="194.5" y="236" class="f p2" style="animation-delay:0.85s">D</text>
+<text x="194.5" y="236" class="f fin" style="animation-delay:0.94s">A</text>
+<rect x="205" y="215" width="17" height="30" rx="3" fill="#161B22"/>
+<line x1="205" y1="230" x2="222" y2="230" stroke="#05070A" stroke-width="1.2"/>
+<text x="213.5" y="236" class="f p1" style="animation-delay:0.80s">Q</text>
+<text x="213.5" y="236" class="f p2" style="animation-delay:0.89s">F</text>
+<text x="213.5" y="236" class="f fin" style="animation-delay:0.98s"></text>
+<rect x="224" y="215" width="17" height="30" rx="3" fill="#161B22"/>
+<line x1="224" y1="230" x2="241" y2="230" stroke="#05070A" stroke-width="1.2"/>
+<text x="232.5" y="236" class="f p1" style="animation-delay:0.83s">G</text>
+<text x="232.5" y="236" class="f p2" style="animation-delay:0.92s">T</text>
+<text x="232.5" y="236" class="f fin" style="animation-delay:1.01s">E</text>
+<rect x="243" y="215" width="17" height="30" rx="3" fill="#161B22"/>
+<line x1="243" y1="230" x2="260" y2="230" stroke="#05070A" stroke-width="1.2"/>
+<text x="251.5" y="236" class="f p1" style="animation-delay:0.86s">I</text>
+<text x="251.5" y="236" class="f p2" style="animation-delay:0.95s">J</text>
+<text x="251.5" y="236" class="f fin" style="animation-delay:1.04s">N</text>
+<rect x="262" y="215" width="17" height="30" rx="3" fill="#161B22"/>
+<line x1="262" y1="230" x2="279" y2="230" stroke="#05070A" stroke-width="1.2"/>
+<text x="270.5" y="236" class="f p1" style="animation-delay:0.90s">W</text>
+<text x="270.5" y="236" class="f p2" style="animation-delay:0.99s">L</text>
+<text x="270.5" y="236" class="f fin" style="animation-delay:1.08s">G</text>
+<rect x="281" y="215" width="17" height="30" rx="3" fill="#161B22"/>
+<line x1="281" y1="230" x2="298" y2="230" stroke="#05070A" stroke-width="1.2"/>
+<text x="289.5" y="236" class="f p1" style="animation-delay:0.94s">M</text>
+<text x="289.5" y="236" class="f p2" style="animation-delay:1.03s">Z</text>
+<text x="289.5" y="236" class="f fin" style="animation-delay:1.11s">I</text>
+<rect x="300" y="215" width="17" height="30" rx="3" fill="#161B22"/>
+<line x1="300" y1="230" x2="317" y2="230" stroke="#05070A" stroke-width="1.2"/>
+<text x="308.5" y="236" class="f p1" style="animation-delay:0.97s">O</text>
+<text x="308.5" y="236" class="f p2" style="animation-delay:1.06s">P</text>
+<text x="308.5" y="236" class="f fin" style="animation-delay:1.15s">N</text>
+<rect x="319" y="215" width="17" height="30" rx="3" fill="#161B22"/>
+<line x1="319" y1="230" x2="336" y2="230" stroke="#05070A" stroke-width="1.2"/>
+<text x="327.5" y="236" class="f p1" style="animation-delay:1.00s">2</text>
+<text x="327.5" y="236" class="f p2" style="animation-delay:1.09s">R</text>
+<text x="327.5" y="236" class="f fin" style="animation-delay:1.18s">E</text>
+<rect x="338" y="215" width="17" height="30" rx="3" fill="#161B22"/>
+<line x1="338" y1="230" x2="355" y2="230" stroke="#05070A" stroke-width="1.2"/>
+<text x="346.5" y="236" class="f p1" style="animation-delay:1.04s">S</text>
+<text x="346.5" y="236" class="f p2" style="animation-delay:1.13s">5</text>
+<text x="346.5" y="236" class="f fin" style="animation-delay:1.22s"></text>
+<rect x="357" y="215" width="17" height="30" rx="3" fill="#161B22"/>
+<line x1="357" y1="230" x2="374" y2="230" stroke="#05070A" stroke-width="1.2"/>
+<text x="365.5" y="236" class="f p1" style="animation-delay:1.08s">U</text>
+<text x="365.5" y="236" class="f p2" style="animation-delay:1.17s">V</text>
+<text x="365.5" y="236" class="f fin" style="animation-delay:1.26s"></text>
+<rect x="376" y="215" width="17" height="30" rx="3" fill="#161B22"/>
+<line x1="376" y1="230" x2="393" y2="230" stroke="#05070A" stroke-width="1.2"/>
+<text x="384.5" y="236" class="f p1" style="animation-delay:1.11s">8</text>
+<text x="384.5" y="236" class="f p2" style="animation-delay:1.20s">X</text>
+<text x="384.5" y="236" class="f fin" style="animation-delay:1.29s"></text>
+<rect x="395" y="215" width="17" height="30" rx="3" fill="#161B22"/>
+<line x1="395" y1="230" x2="412" y2="230" stroke="#05070A" stroke-width="1.2"/>
+<text x="403.5" y="236" class="f p1" style="animation-delay:1.15s">Y</text>
+<text x="403.5" y="236" class="f p2" style="animation-delay:1.24s">B</text>
+<text x="403.5" y="236" class="f fin" style="animation-delay:1.32s"></text>
+<text x="440" y="236" class="via">Go · scheduler · WMS</text>
+<rect x="790" y="215" width="17" height="30" rx="3" fill="#161B22"/>
+<line x1="790" y1="230" x2="807" y2="230" stroke="#05070A" stroke-width="1.2"/>
+<text x="798.5" y="236" class="f p1" style="animation-delay:0.92s">0</text>
+<text x="798.5" y="236" class="f p2" style="animation-delay:1.01s">1</text>
+<text x="798.5" y="236" class="f fin" style="animation-delay:1.10s">2</text>
+<text x="900" y="236" class="stat" fill="#3FB950">IN SERVICE</text>
+<line x1="32" y1="266" x2="1168" y2="266" stroke="#1C222B"/>
+<circle cx="62" cy="288" r="15" fill="#FF6B6B"/>
+<text x="62" y="293" text-anchor="middle" style="font:800 15px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;fill:#0B0E13">D</text>
+<rect x="110" y="273" width="17" height="30" rx="3" fill="#161B22"/>
+<line x1="110" y1="288" x2="127" y2="288" stroke="#05070A" stroke-width="1.2"/>
+<text x="118.5" y="294" class="f p1" style="animation-delay:0.84s">E</text>
+<text x="118.5" y="294" class="f p2" style="animation-delay:0.93s">3</text>
+<text x="118.5" y="294" class="f fin" style="animation-delay:1.02s">W</text>
+<rect x="129" y="273" width="17" height="30" rx="3" fill="#161B22"/>
+<line x1="129" y1="288" x2="146" y2="288" stroke="#05070A" stroke-width="1.2"/>
+<text x="137.5" y="294" class="f p1" style="animation-delay:0.88s">4</text>
+<text x="137.5" y="294" class="f p2" style="animation-delay:0.97s">H</text>
+<text x="137.5" y="294" class="f fin" style="animation-delay:1.06s">I</text>
+<rect x="148" y="273" width="17" height="30" rx="3" fill="#161B22"/>
+<line x1="148" y1="288" x2="165" y2="288" stroke="#05070A" stroke-width="1.2"/>
+<text x="156.5" y="294" class="f p1" style="animation-delay:0.91s">6</text>
+<text x="156.5" y="294" class="f p2" style="animation-delay:1.00s">7</text>
+<text x="156.5" y="294" class="f fin" style="animation-delay:1.09s">F</text>
+<rect x="167" y="273" width="17" height="30" rx="3" fill="#161B22"/>
+<line x1="167" y1="288" x2="184" y2="288" stroke="#05070A" stroke-width="1.2"/>
+<text x="175.5" y="294" class="f p1" style="animation-delay:0.95s">K</text>
+<text x="175.5" y="294" class="f p2" style="animation-delay:1.04s">9</text>
+<text x="175.5" y="294" class="f fin" style="animation-delay:1.13s">I</text>
+<rect x="186" y="273" width="17" height="30" rx="3" fill="#161B22"/>
+<line x1="186" y1="288" x2="203" y2="288" stroke="#05070A" stroke-width="1.2"/>
+<text x="194.5" y="294" class="f p1" style="animation-delay:0.98s">A</text>
+<text x="194.5" y="294" class="f p2" style="animation-delay:1.07s">N</text>
+<text x="194.5" y="294" class="f fin" style="animation-delay:1.16s"></text>
+<rect x="205" y="273" width="17" height="30" rx="3" fill="#161B22"/>
+<line x1="205" y1="288" x2="222" y2="288" stroke="#05070A" stroke-width="1.2"/>
+<text x="213.5" y="294" class="f p1" style="animation-delay:1.02s">C</text>
+<text x="213.5" y="294" class="f p2" style="animation-delay:1.11s">D</text>
+<text x="213.5" y="294" class="f fin" style="animation-delay:1.20s">A</text>
+<rect x="224" y="273" width="17" height="30" rx="3" fill="#161B22"/>
+<line x1="224" y1="288" x2="241" y2="288" stroke="#05070A" stroke-width="1.2"/>
+<text x="232.5" y="294" class="f p1" style="animation-delay:1.05s">Q</text>
+<text x="232.5" y="294" class="f p2" style="animation-delay:1.14s">F</text>
+<text x="232.5" y="294" class="f fin" style="animation-delay:1.23s">T</text>
+<rect x="243" y="273" width="17" height="30" rx="3" fill="#161B22"/>
+<line x1="243" y1="288" x2="260" y2="288" stroke="#05070A" stroke-width="1.2"/>
+<text x="251.5" y="294" class="f p1" style="animation-delay:1.09s">G</text>
+<text x="251.5" y="294" class="f p2" style="animation-delay:1.18s">T</text>
+<text x="251.5" y="294" class="f fin" style="animation-delay:1.27s">T</text>
+<rect x="262" y="273" width="17" height="30" rx="3" fill="#161B22"/>
+<line x1="262" y1="288" x2="279" y2="288" stroke="#05070A" stroke-width="1.2"/>
+<text x="270.5" y="294" class="f p1" style="animation-delay:1.12s">I</text>
+<text x="270.5" y="294" class="f p2" style="animation-delay:1.21s">J</text>
+<text x="270.5" y="294" class="f fin" style="animation-delay:1.30s">E</text>
+<rect x="281" y="273" width="17" height="30" rx="3" fill="#161B22"/>
+<line x1="281" y1="288" x2="298" y2="288" stroke="#05070A" stroke-width="1.2"/>
+<text x="289.5" y="294" class="f p1" style="animation-delay:1.16s">W</text>
+<text x="289.5" y="294" class="f p2" style="animation-delay:1.25s">L</text>
+<text x="289.5" y="294" class="f fin" style="animation-delay:1.34s">N</text>
+<rect x="300" y="273" width="17" height="30" rx="3" fill="#161B22"/>
+<line x1="300" y1="288" x2="317" y2="288" stroke="#05070A" stroke-width="1.2"/>
+<text x="308.5" y="294" class="f p1" style="animation-delay:1.19s">M</text>
+<text x="308.5" y="294" class="f p2" style="animation-delay:1.28s">Z</text>
+<text x="308.5" y="294" class="f fin" style="animation-delay:1.37s">D</text>
+<rect x="319" y="273" width="17" height="30" rx="3" fill="#161B22"/>
+<line x1="319" y1="288" x2="336" y2="288" stroke="#05070A" stroke-width="1.2"/>
+<text x="327.5" y="294" class="f p1" style="animation-delay:1.23s">O</text>
+<text x="327.5" y="294" class="f p2" style="animation-delay:1.32s">P</text>
+<text x="327.5" y="294" class="f fin" style="animation-delay:1.41s">A</text>
+<rect x="338" y="273" width="17" height="30" rx="3" fill="#161B22"/>
+<line x1="338" y1="288" x2="355" y2="288" stroke="#05070A" stroke-width="1.2"/>
+<text x="346.5" y="294" class="f p1" style="animation-delay:1.26s">2</text>
+<text x="346.5" y="294" class="f p2" style="animation-delay:1.35s">R</text>
+<text x="346.5" y="294" class="f fin" style="animation-delay:1.44s">N</text>
+<rect x="357" y="273" width="17" height="30" rx="3" fill="#161B22"/>
+<line x1="357" y1="288" x2="374" y2="288" stroke="#05070A" stroke-width="1.2"/>
+<text x="365.5" y="294" class="f p1" style="animation-delay:1.30s">S</text>
+<text x="365.5" y="294" class="f p2" style="animation-delay:1.39s">5</text>
+<text x="365.5" y="294" class="f fin" style="animation-delay:1.48s">C</text>
+<rect x="376" y="273" width="17" height="30" rx="3" fill="#161B22"/>
+<line x1="376" y1="288" x2="393" y2="288" stroke="#05070A" stroke-width="1.2"/>
+<text x="384.5" y="294" class="f p1" style="animation-delay:1.33s">U</text>
+<text x="384.5" y="294" class="f p2" style="animation-delay:1.42s">V</text>
+<text x="384.5" y="294" class="f fin" style="animation-delay:1.51s">E</text>
+<rect x="395" y="273" width="17" height="30" rx="3" fill="#161B22"/>
+<line x1="395" y1="288" x2="412" y2="288" stroke="#05070A" stroke-width="1.2"/>
+<text x="403.5" y="294" class="f p1" style="animation-delay:1.37s">8</text>
+<text x="403.5" y="294" class="f p2" style="animation-delay:1.46s">X</text>
+<text x="403.5" y="294" class="f fin" style="animation-delay:1.55s"></text>
+<text x="440" y="294" class="via">Laravel · MikroTik API</text>
+<rect x="790" y="273" width="17" height="30" rx="3" fill="#161B22"/>
+<line x1="790" y1="288" x2="807" y2="288" stroke="#05070A" stroke-width="1.2"/>
+<text x="798.5" y="294" class="f p1" style="animation-delay:1.14s">Y</text>
+<text x="798.5" y="294" class="f p2" style="animation-delay:1.23s">B</text>
+<text x="798.5" y="294" class="f fin" style="animation-delay:1.32s">3</text>
+<text x="900" y="294" class="stat" fill="#E6EDF3">ON TIME</text>
+<line x1="32" y1="324" x2="1168" y2="324" stroke="#1C222B"/>
+<circle cx="62" cy="346" r="15" fill="#4CC9F0"/>
+<text x="62" y="351" text-anchor="middle" style="font:800 15px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;fill:#0B0E13">F</text>
+<rect x="110" y="331" width="17" height="30" rx="3" fill="#161B22"/>
+<line x1="110" y1="346" x2="127" y2="346" stroke="#05070A" stroke-width="1.2"/>
+<text x="118.5" y="352" class="f p1" style="animation-delay:1.06s">0</text>
+<text x="118.5" y="352" class="f p2" style="animation-delay:1.15s">1</text>
+<text x="118.5" y="352" class="f fin" style="animation-delay:1.24s">I</text>
+<rect x="129" y="331" width="17" height="30" rx="3" fill="#161B22"/>
+<line x1="129" y1="346" x2="146" y2="346" stroke="#05070A" stroke-width="1.2"/>
+<text x="137.5" y="352" class="f p1" style="animation-delay:1.09s">E</text>
+<text x="137.5" y="352" class="f p2" style="animation-delay:1.19s">3</text>
+<text x="137.5" y="352" class="f fin" style="animation-delay:1.27s">B</text>
+<rect x="148" y="331" width="17" height="30" rx="3" fill="#161B22"/>
+<line x1="148" y1="346" x2="165" y2="346" stroke="#05070A" stroke-width="1.2"/>
+<text x="156.5" y="352" class="f p1" style="animation-delay:1.13s">4</text>
+<text x="156.5" y="352" class="f p2" style="animation-delay:1.22s">H</text>
+<text x="156.5" y="352" class="f fin" style="animation-delay:1.31s">R</text>
+<rect x="167" y="331" width="17" height="30" rx="3" fill="#161B22"/>
+<line x1="167" y1="346" x2="184" y2="346" stroke="#05070A" stroke-width="1.2"/>
+<text x="175.5" y="352" class="f p1" style="animation-delay:1.17s">6</text>
+<text x="175.5" y="352" class="f p2" style="animation-delay:1.26s">7</text>
+<text x="175.5" y="352" class="f fin" style="animation-delay:1.34s">A</text>
+<rect x="186" y="331" width="17" height="30" rx="3" fill="#161B22"/>
+<line x1="186" y1="346" x2="203" y2="346" stroke="#05070A" stroke-width="1.2"/>
+<text x="194.5" y="352" class="f p1" style="animation-delay:1.20s">K</text>
+<text x="194.5" y="352" class="f p2" style="animation-delay:1.29s">9</text>
+<text x="194.5" y="352" class="f fin" style="animation-delay:1.38s">B</text>
+<rect x="205" y="331" width="17" height="30" rx="3" fill="#161B22"/>
+<line x1="205" y1="346" x2="222" y2="346" stroke="#05070A" stroke-width="1.2"/>
+<text x="213.5" y="352" class="f p1" style="animation-delay:1.24s">A</text>
+<text x="213.5" y="352" class="f p2" style="animation-delay:1.33s">N</text>
+<text x="213.5" y="352" class="f fin" style="animation-delay:1.42s">R</text>
+<rect x="224" y="331" width="17" height="30" rx="3" fill="#161B22"/>
+<line x1="224" y1="346" x2="241" y2="346" stroke="#05070A" stroke-width="1.2"/>
+<text x="232.5" y="352" class="f p1" style="animation-delay:1.27s">C</text>
+<text x="232.5" y="352" class="f p2" style="animation-delay:1.36s">D</text>
+<text x="232.5" y="352" class="f fin" style="animation-delay:1.45s">A</text>
+<rect x="243" y="331" width="17" height="30" rx="3" fill="#161B22"/>
+<line x1="243" y1="346" x2="260" y2="346" stroke="#05070A" stroke-width="1.2"/>
+<text x="251.5" y="352" class="f p1" style="animation-delay:1.31s">Q</text>
+<text x="251.5" y="352" class="f p2" style="animation-delay:1.40s">F</text>
+<text x="251.5" y="352" class="f fin" style="animation-delay:1.49s">I</text>
+<rect x="262" y="331" width="17" height="30" rx="3" fill="#161B22"/>
+<line x1="262" y1="346" x2="279" y2="346" stroke="#05070A" stroke-width="1.2"/>
+<text x="270.5" y="352" class="f p1" style="animation-delay:1.34s">G</text>
+<text x="270.5" y="352" class="f p2" style="animation-delay:1.43s">T</text>
+<text x="270.5" y="352" class="f fin" style="animation-delay:1.52s">N</text>
+<rect x="281" y="331" width="17" height="30" rx="3" fill="#161B22"/>
+<line x1="281" y1="346" x2="298" y2="346" stroke="#05070A" stroke-width="1.2"/>
+<text x="289.5" y="352" class="f p1" style="animation-delay:1.38s">I</text>
+<text x="289.5" y="352" class="f p2" style="animation-delay:1.47s">J</text>
+<text x="289.5" y="352" class="f fin" style="animation-delay:1.55s"></text>
+<rect x="300" y="331" width="17" height="30" rx="3" fill="#161B22"/>
+<line x1="300" y1="346" x2="317" y2="346" stroke="#05070A" stroke-width="1.2"/>
+<text x="308.5" y="352" class="f p1" style="animation-delay:1.41s">W</text>
+<text x="308.5" y="352" class="f p2" style="animation-delay:1.50s">L</text>
+<text x="308.5" y="352" class="f fin" style="animation-delay:1.59s"></text>
+<rect x="319" y="331" width="17" height="30" rx="3" fill="#161B22"/>
+<line x1="319" y1="346" x2="336" y2="346" stroke="#05070A" stroke-width="1.2"/>
+<text x="327.5" y="352" class="f p1" style="animation-delay:1.45s">M</text>
+<text x="327.5" y="352" class="f p2" style="animation-delay:1.54s">Z</text>
+<text x="327.5" y="352" class="f fin" style="animation-delay:1.63s"></text>
+<rect x="338" y="331" width="17" height="30" rx="3" fill="#161B22"/>
+<line x1="338" y1="346" x2="355" y2="346" stroke="#05070A" stroke-width="1.2"/>
+<text x="346.5" y="352" class="f p1" style="animation-delay:1.48s">O</text>
+<text x="346.5" y="352" class="f p2" style="animation-delay:1.57s">P</text>
+<text x="346.5" y="352" class="f fin" style="animation-delay:1.66s"></text>
+<rect x="357" y="331" width="17" height="30" rx="3" fill="#161B22"/>
+<line x1="357" y1="346" x2="374" y2="346" stroke="#05070A" stroke-width="1.2"/>
+<text x="365.5" y="352" class="f p1" style="animation-delay:1.52s">2</text>
+<text x="365.5" y="352" class="f p2" style="animation-delay:1.61s">R</text>
+<text x="365.5" y="352" class="f fin" style="animation-delay:1.70s"></text>
+<rect x="376" y="331" width="17" height="30" rx="3" fill="#161B22"/>
+<line x1="376" y1="346" x2="393" y2="346" stroke="#05070A" stroke-width="1.2"/>
+<text x="384.5" y="352" class="f p1" style="animation-delay:1.55s">S</text>
+<text x="384.5" y="352" class="f p2" style="animation-delay:1.64s">5</text>
+<text x="384.5" y="352" class="f fin" style="animation-delay:1.73s"></text>
+<rect x="395" y="331" width="17" height="30" rx="3" fill="#161B22"/>
+<line x1="395" y1="346" x2="412" y2="346" stroke="#05070A" stroke-width="1.2"/>
+<text x="403.5" y="352" class="f p1" style="animation-delay:1.58s">U</text>
+<text x="403.5" y="352" class="f p2" style="animation-delay:1.68s">V</text>
+<text x="403.5" y="352" class="f fin" style="animation-delay:1.76s"></text>
+<text x="440" y="352" class="via">Next.js · second brain</text>
+<rect x="790" y="331" width="17" height="30" rx="3" fill="#161B22"/>
+<line x1="790" y1="346" x2="807" y2="346" stroke="#05070A" stroke-width="1.2"/>
+<text x="798.5" y="352" class="f p1" style="animation-delay:1.36s">8</text>
+<text x="798.5" y="352" class="f p2" style="animation-delay:1.45s">X</text>
+<text x="798.5" y="352" class="f fin" style="animation-delay:1.54s">4</text>
+<text x="900" y="352" class="stat blink" fill="#FFB020">BOARDING</text>
+<line x1="32" y1="382" x2="1168" y2="382" stroke="#1C222B"/>
+<circle cx="62" cy="404" r="15" fill="#4CC9F0"/>
+<text x="62" y="409" text-anchor="middle" style="font:800 15px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;fill:#0B0E13">F</text>
+<rect x="110" y="389" width="17" height="30" rx="3" fill="#161B22"/>
+<line x1="110" y1="404" x2="127" y2="404" stroke="#05070A" stroke-width="1.2"/>
+<text x="118.5" y="410" class="f p1" style="animation-delay:1.28s">Y</text>
+<text x="118.5" y="410" class="f p2" style="animation-delay:1.37s">B</text>
+<text x="118.5" y="410" class="f fin" style="animation-delay:1.46s">J</text>
+<rect x="129" y="389" width="17" height="30" rx="3" fill="#161B22"/>
+<line x1="129" y1="404" x2="146" y2="404" stroke="#05070A" stroke-width="1.2"/>
+<text x="137.5" y="410" class="f p1" style="animation-delay:1.31s">0</text>
+<text x="137.5" y="410" class="f p2" style="animation-delay:1.41s">1</text>
+<text x="137.5" y="410" class="f fin" style="animation-delay:1.49s">U</text>
+<rect x="148" y="389" width="17" height="30" rx="3" fill="#161B22"/>
+<line x1="148" y1="404" x2="165" y2="404" stroke="#05070A" stroke-width="1.2"/>
+<text x="156.5" y="410" class="f p1" style="animation-delay:1.35s">E</text>
+<text x="156.5" y="410" class="f p2" style="animation-delay:1.44s">3</text>
+<text x="156.5" y="410" class="f fin" style="animation-delay:1.53s">J</text>
+<rect x="167" y="389" width="17" height="30" rx="3" fill="#161B22"/>
+<line x1="167" y1="404" x2="184" y2="404" stroke="#05070A" stroke-width="1.2"/>
+<text x="175.5" y="410" class="f p1" style="animation-delay:1.39s">4</text>
+<text x="175.5" y="410" class="f p2" style="animation-delay:1.48s">H</text>
+<text x="175.5" y="410" class="f fin" style="animation-delay:1.56s">U</text>
+<rect x="186" y="389" width="17" height="30" rx="3" fill="#161B22"/>
+<line x1="186" y1="404" x2="203" y2="404" stroke="#05070A" stroke-width="1.2"/>
+<text x="194.5" y="410" class="f p1" style="animation-delay:1.42s">6</text>
+<text x="194.5" y="410" class="f p2" style="animation-delay:1.51s">7</text>
+<text x="194.5" y="410" class="f fin" style="animation-delay:1.60s">R</text>
+<rect x="205" y="389" width="17" height="30" rx="3" fill="#161B22"/>
+<line x1="205" y1="404" x2="222" y2="404" stroke="#05070A" stroke-width="1.2"/>
+<text x="213.5" y="410" class="f p1" style="animation-delay:1.46s">K</text>
+<text x="213.5" y="410" class="f p2" style="animation-delay:1.55s">9</text>
+<text x="213.5" y="410" class="f fin" style="animation-delay:1.64s">L</text>
+<rect x="224" y="389" width="17" height="30" rx="3" fill="#161B22"/>
+<line x1="224" y1="404" x2="241" y2="404" stroke="#05070A" stroke-width="1.2"/>
+<text x="232.5" y="410" class="f p1" style="animation-delay:1.49s">A</text>
+<text x="232.5" y="410" class="f p2" style="animation-delay:1.58s">N</text>
+<text x="232.5" y="410" class="f fin" style="animation-delay:1.67s">Y</text>
+<rect x="243" y="389" width="17" height="30" rx="3" fill="#161B22"/>
+<line x1="243" y1="404" x2="260" y2="404" stroke="#05070A" stroke-width="1.2"/>
+<text x="251.5" y="410" class="f p1" style="animation-delay:1.53s">C</text>
+<text x="251.5" y="410" class="f p2" style="animation-delay:1.62s">D</text>
+<text x="251.5" y="410" class="f fin" style="animation-delay:1.71s"></text>
+<rect x="262" y="389" width="17" height="30" rx="3" fill="#161B22"/>
+<line x1="262" y1="404" x2="279" y2="404" stroke="#05070A" stroke-width="1.2"/>
+<text x="270.5" y="410" class="f p1" style="animation-delay:1.56s">Q</text>
+<text x="270.5" y="410" class="f p2" style="animation-delay:1.65s">F</text>
+<text x="270.5" y="410" class="f fin" style="animation-delay:1.74s">M</text>
+<rect x="281" y="389" width="17" height="30" rx="3" fill="#161B22"/>
+<line x1="281" y1="404" x2="298" y2="404" stroke="#05070A" stroke-width="1.2"/>
+<text x="289.5" y="410" class="f p1" style="animation-delay:1.60s">G</text>
+<text x="289.5" y="410" class="f p2" style="animation-delay:1.69s">T</text>
+<text x="289.5" y="410" class="f fin" style="animation-delay:1.78s">O</text>
+<rect x="300" y="389" width="17" height="30" rx="3" fill="#161B22"/>
+<line x1="300" y1="404" x2="317" y2="404" stroke="#05070A" stroke-width="1.2"/>
+<text x="308.5" y="410" class="f p1" style="animation-delay:1.63s">I</text>
+<text x="308.5" y="410" class="f p2" style="animation-delay:1.72s">J</text>
+<text x="308.5" y="410" class="f fin" style="animation-delay:1.81s">O</text>
+<rect x="319" y="389" width="17" height="30" rx="3" fill="#161B22"/>
+<line x1="319" y1="404" x2="336" y2="404" stroke="#05070A" stroke-width="1.2"/>
+<text x="327.5" y="410" class="f p1" style="animation-delay:1.67s">W</text>
+<text x="327.5" y="410" class="f p2" style="animation-delay:1.76s">L</text>
+<text x="327.5" y="410" class="f fin" style="animation-delay:1.84s">D</text>
+<rect x="338" y="389" width="17" height="30" rx="3" fill="#161B22"/>
+<line x1="338" y1="404" x2="355" y2="404" stroke="#05070A" stroke-width="1.2"/>
+<text x="346.5" y="410" class="f p1" style="animation-delay:1.70s">M</text>
+<text x="346.5" y="410" class="f p2" style="animation-delay:1.79s">Z</text>
+<text x="346.5" y="410" class="f fin" style="animation-delay:1.88s"></text>
+<rect x="357" y="389" width="17" height="30" rx="3" fill="#161B22"/>
+<line x1="357" y1="404" x2="374" y2="404" stroke="#05070A" stroke-width="1.2"/>
+<text x="365.5" y="410" class="f p1" style="animation-delay:1.74s">O</text>
+<text x="365.5" y="410" class="f p2" style="animation-delay:1.83s">P</text>
+<text x="365.5" y="410" class="f fin" style="animation-delay:1.92s"></text>
+<rect x="376" y="389" width="17" height="30" rx="3" fill="#161B22"/>
+<line x1="376" y1="404" x2="393" y2="404" stroke="#05070A" stroke-width="1.2"/>
+<text x="384.5" y="410" class="f p1" style="animation-delay:1.77s">2</text>
+<text x="384.5" y="410" class="f p2" style="animation-delay:1.86s">R</text>
+<text x="384.5" y="410" class="f fin" style="animation-delay:1.95s"></text>
+<rect x="395" y="389" width="17" height="30" rx="3" fill="#161B22"/>
+<line x1="395" y1="404" x2="412" y2="404" stroke="#05070A" stroke-width="1.2"/>
+<text x="403.5" y="410" class="f p1" style="animation-delay:1.81s">S</text>
+<text x="403.5" y="410" class="f p2" style="animation-delay:1.90s">5</text>
+<text x="403.5" y="410" class="f fin" style="animation-delay:1.99s"></text>
+<text x="440" y="410" class="via">Next.js · face AI</text>
+<rect x="790" y="389" width="17" height="30" rx="3" fill="#161B22"/>
+<line x1="790" y1="404" x2="807" y2="404" stroke="#05070A" stroke-width="1.2"/>
+<text x="798.5" y="410" class="f p1" style="animation-delay:1.58s">U</text>
+<text x="798.5" y="410" class="f p2" style="animation-delay:1.67s">V</text>
+<text x="798.5" y="410" class="f fin" style="animation-delay:1.76s">5</text>
+<text x="900" y="410" class="stat" fill="#E6EDF3">ON TIME</text>
+<line x1="32" y1="440" x2="1168" y2="440" stroke="#1C222B"/>
+<circle cx="62" cy="462" r="15" fill="#FFB020"/>
+<text x="62" y="467" text-anchor="middle" style="font:800 15px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;fill:#0B0E13">B</text>
+<rect x="110" y="447" width="17" height="30" rx="3" fill="#161B22"/>
+<line x1="110" y1="462" x2="127" y2="462" stroke="#05070A" stroke-width="1.2"/>
+<text x="118.5" y="468" class="f p1" style="animation-delay:1.50s">8</text>
+<text x="118.5" y="468" class="f p2" style="animation-delay:1.59s">X</text>
+<text x="118.5" y="468" class="f fin" style="animation-delay:1.68s">M</text>
+<rect x="129" y="447" width="17" height="30" rx="3" fill="#161B22"/>
+<line x1="129" y1="462" x2="146" y2="462" stroke="#05070A" stroke-width="1.2"/>
+<text x="137.5" y="468" class="f p1" style="animation-delay:1.53s">Y</text>
+<text x="137.5" y="468" class="f p2" style="animation-delay:1.63s">B</text>
+<text x="137.5" y="468" class="f fin" style="animation-delay:1.71s">R</text>
+<rect x="148" y="447" width="17" height="30" rx="3" fill="#161B22"/>
+<line x1="148" y1="462" x2="165" y2="462" stroke="#05070A" stroke-width="1.2"/>
+<text x="156.5" y="468" class="f p1" style="animation-delay:1.57s">0</text>
+<text x="156.5" y="468" class="f p2" style="animation-delay:1.66s">1</text>
+<text x="156.5" y="468" class="f fin" style="animation-delay:1.75s">T</text>
+<rect x="167" y="447" width="17" height="30" rx="3" fill="#161B22"/>
+<line x1="167" y1="462" x2="184" y2="462" stroke="#05070A" stroke-width="1.2"/>
+<text x="175.5" y="468" class="f p1" style="animation-delay:1.60s">E</text>
+<text x="175.5" y="468" class="f p2" style="animation-delay:1.70s">3</text>
+<text x="175.5" y="468" class="f fin" style="animation-delay:1.78s"></text>
+<rect x="186" y="447" width="17" height="30" rx="3" fill="#161B22"/>
+<line x1="186" y1="462" x2="203" y2="462" stroke="#05070A" stroke-width="1.2"/>
+<text x="194.5" y="468" class="f p1" style="animation-delay:1.64s">4</text>
+<text x="194.5" y="468" class="f p2" style="animation-delay:1.73s">H</text>
+<text x="194.5" y="468" class="f fin" style="animation-delay:1.82s">S</text>
+<rect x="205" y="447" width="17" height="30" rx="3" fill="#161B22"/>
+<line x1="205" y1="462" x2="222" y2="462" stroke="#05070A" stroke-width="1.2"/>
+<text x="213.5" y="468" class="f p1" style="animation-delay:1.68s">6</text>
+<text x="213.5" y="468" class="f p2" style="animation-delay:1.77s">7</text>
+<text x="213.5" y="468" class="f fin" style="animation-delay:1.85s">C</text>
+<rect x="224" y="447" width="17" height="30" rx="3" fill="#161B22"/>
+<line x1="224" y1="462" x2="241" y2="462" stroke="#05070A" stroke-width="1.2"/>
+<text x="232.5" y="468" class="f p1" style="animation-delay:1.71s">K</text>
+<text x="232.5" y="468" class="f p2" style="animation-delay:1.80s">9</text>
+<text x="232.5" y="468" class="f fin" style="animation-delay:1.89s">H</text>
+<rect x="243" y="447" width="17" height="30" rx="3" fill="#161B22"/>
+<line x1="243" y1="462" x2="260" y2="462" stroke="#05070A" stroke-width="1.2"/>
+<text x="251.5" y="468" class="f p1" style="animation-delay:1.75s">A</text>
+<text x="251.5" y="468" class="f p2" style="animation-delay:1.84s">N</text>
+<text x="251.5" y="468" class="f fin" style="animation-delay:1.93s">E</text>
+<rect x="262" y="447" width="17" height="30" rx="3" fill="#161B22"/>
+<line x1="262" y1="462" x2="279" y2="462" stroke="#05070A" stroke-width="1.2"/>
+<text x="270.5" y="468" class="f p1" style="animation-delay:1.78s">C</text>
+<text x="270.5" y="468" class="f p2" style="animation-delay:1.87s">D</text>
+<text x="270.5" y="468" class="f fin" style="animation-delay:1.96s">D</text>
+<rect x="281" y="447" width="17" height="30" rx="3" fill="#161B22"/>
+<line x1="281" y1="462" x2="298" y2="462" stroke="#05070A" stroke-width="1.2"/>
+<text x="289.5" y="468" class="f p1" style="animation-delay:1.81s">Q</text>
+<text x="289.5" y="468" class="f p2" style="animation-delay:1.91s">F</text>
+<text x="289.5" y="468" class="f fin" style="animation-delay:1.99s">U</text>
+<rect x="300" y="447" width="17" height="30" rx="3" fill="#161B22"/>
+<line x1="300" y1="462" x2="317" y2="462" stroke="#05070A" stroke-width="1.2"/>
+<text x="308.5" y="468" class="f p1" style="animation-delay:1.85s">G</text>
+<text x="308.5" y="468" class="f p2" style="animation-delay:1.94s">T</text>
+<text x="308.5" y="468" class="f fin" style="animation-delay:2.03s">L</text>
+<rect x="319" y="447" width="17" height="30" rx="3" fill="#161B22"/>
+<line x1="319" y1="462" x2="336" y2="462" stroke="#05070A" stroke-width="1.2"/>
+<text x="327.5" y="468" class="f p1" style="animation-delay:1.89s">I</text>
+<text x="327.5" y="468" class="f p2" style="animation-delay:1.98s">J</text>
+<text x="327.5" y="468" class="f fin" style="animation-delay:2.06s">E</text>
+<rect x="338" y="447" width="17" height="30" rx="3" fill="#161B22"/>
+<line x1="338" y1="462" x2="355" y2="462" stroke="#05070A" stroke-width="1.2"/>
+<text x="346.5" y="468" class="f p1" style="animation-delay:1.92s">W</text>
+<text x="346.5" y="468" class="f p2" style="animation-delay:2.01s">L</text>
+<text x="346.5" y="468" class="f fin" style="animation-delay:2.10s">S</text>
+<rect x="357" y="447" width="17" height="30" rx="3" fill="#161B22"/>
+<line x1="357" y1="462" x2="374" y2="462" stroke="#05070A" stroke-width="1.2"/>
+<text x="365.5" y="468" class="f p1" style="animation-delay:1.96s">M</text>
+<text x="365.5" y="468" class="f p2" style="animation-delay:2.04s">Z</text>
+<text x="365.5" y="468" class="f fin" style="animation-delay:2.14s"></text>
+<rect x="376" y="447" width="17" height="30" rx="3" fill="#161B22"/>
+<line x1="376" y1="462" x2="393" y2="462" stroke="#05070A" stroke-width="1.2"/>
+<text x="384.5" y="468" class="f p1" style="animation-delay:1.99s">O</text>
+<text x="384.5" y="468" class="f p2" style="animation-delay:2.08s">P</text>
+<text x="384.5" y="468" class="f fin" style="animation-delay:2.17s"></text>
+<rect x="395" y="447" width="17" height="30" rx="3" fill="#161B22"/>
+<line x1="395" y1="462" x2="412" y2="462" stroke="#05070A" stroke-width="1.2"/>
+<text x="403.5" y="468" class="f p1" style="animation-delay:2.02s">2</text>
+<text x="403.5" y="468" class="f p2" style="animation-delay:2.11s">R</text>
+<text x="403.5" y="468" class="f fin" style="animation-delay:2.21s"></text>
+<text x="440" y="468" class="via">Go · REST API</text>
+<rect x="790" y="447" width="17" height="30" rx="3" fill="#161B22"/>
+<line x1="790" y1="462" x2="807" y2="462" stroke="#05070A" stroke-width="1.2"/>
+<text x="798.5" y="468" class="f p1" style="animation-delay:1.80s">S</text>
+<text x="798.5" y="468" class="f p2" style="animation-delay:1.89s">5</text>
+<text x="798.5" y="468" class="f fin" style="animation-delay:1.98s">6</text>
+<text x="900" y="468" class="stat blink" fill="#FFB020">BOARDING</text>
+<line x1="32" y1="498" x2="1168" y2="498" stroke="#1C222B"/>
+<g clip-path="url(#tk)"><text x="40" y="538" class="tick">THANK YOU FOR RIDING LINE I  ·  MIND THE GAP BETWEEN IDEA AND PRODUCTION  ·  NEXT STOP: SYSTEM DESIGN  ·  THANK YOU FOR RIDING LINE I  ·  MIND THE GAP BETWEEN IDEA AND PRODUCTION  ·  NEXT STOP: SYSTEM DESIGN  ·  THANK YOU FOR RIDING LINE I  ·  MIND THE GAP BETWEEN IDEA AND PRODUCTION  ·  NEXT STOP: SYSTEM DESIGN  ·  THANK YOU FOR RIDING LINE I  ·  MIND THE GAP BETWEEN IDEA AND PRODUCTION  ·  NEXT STOP: SYSTEM DESIGN  ·</text></g>
+</svg>

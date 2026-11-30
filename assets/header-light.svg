@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Ibrahim Bahaly — full-stack developer. Laravel, Go, Vue and Next.js.">
+<title>Ibrahim Bahaly — full-stack developer. Laravel, Go, Vue and Next.js.</title>
+<style>
+.tag{font:600 14px ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace;fill:#656D76;letter-spacing:2px}
+.name{font:800 92px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;fill:#1F2328;letter-spacing:-3.5px}
+.sub{font:400 21px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;fill:#656D76}
+.sub b{fill:#1F2328;font-weight:600}
+.lbl{font:600 12px ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace;fill:#656D76;letter-spacing:1.5px}
+.rise{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
+.d1{animation-delay:.1s}.d2{animation-delay:.25s}.d3{animation-delay:.4s}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}}
+.draw{stroke-dasharray:1;animation:draw 1.6s .5s cubic-bezier(.6,0,.2,1) both}
+@keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+.st{animation:pop .45s cubic-bezier(.3,1.6,.5,1) both;transform-box:fill-box;transform-origin:center}
+@keyframes pop{from{opacity:0;transform:scale(.3)}}
+.train{animation:ride 14s 2.4s ease-in-out infinite both}
+@keyframes ride{0.00%{transform:translateX(0px)}5.00%{transform:translateX(0px)}16.67%{transform:translateX(180px)}21.67%{transform:translateX(180px)}33.33%{transform:translateX(360px)}38.33%{transform:translateX(360px)}50.00%{transform:translateX(540px)}55.00%{transform:translateX(540px)}66.67%{transform:translateX(720px)}71.67%{transform:translateX(720px)}83.33%{transform:translateX(900px)}88.33%{transform:translateX(900px)}100.00%{transform:translateX(1080px)}}
+.blink{animation:blink 1.4s steps(2,start) infinite}
+@keyframes blink{50%{opacity:.15}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<g class="rise">
+  <circle cx="74" cy="56" r="14" fill="#C77700"/>
+  <text x="74" y="61" text-anchor="middle" style="font:800 15px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;fill:#F6F8FA">I</text>
+  <text x="100" y="61" class="tag">LINE I · IBRAIIIAN · INDONESIA</text>
+</g>
+<g class="rise">
+  <circle cx="1014" cy="56" r="5" fill="#1A7F37" class="blink"/>
+  <text x="1140" y="61" text-anchor="end" class="tag">IN SERVICE</text>
+</g>
+<text x="56" y="168" class="name rise d1">Ibrahim Bahaly</text>
+<text x="60" y="214" class="sub rise d2"><tspan style="fill:#1F2328;font-weight:600">Full-stack developer.</tspan> Laravel, Go, Vue and Next.js.</text>
+<text x="60" y="244" class="sub rise d3">I build cashier, warehouse, attendance and school systems for real businesses.</text>
+<line x1="60" y1="296" x2="1140" y2="296" stroke="#D8DEE4" stroke-width="6" stroke-linecap="round"/>
+<line x1="60" y1="296" x2="1140" y2="296" stroke="#C77700" stroke-width="6" stroke-linecap="round" pathLength="1" class="draw"/>
+<g class="st" style="animation-delay:0.60s">
+  <circle cx="60" cy="296" r="7" fill="none" stroke="#C77700" stroke-width="3" class="dot"/>
+  <text x="60" y="332" text-anchor="start" class="lbl">HTML</text>
+</g>
+<g class="st" style="animation-delay:0.78s">
+  <circle cx="240" cy="296" r="7" fill="none" stroke="#C77700" stroke-width="3" class="dot"/>
+  <text x="240" y="332" text-anchor="middle" class="lbl">PHP</text>
+</g>
+<g class="st" style="animation-delay:0.96s">
+  <circle cx="420" cy="296" r="7" fill="none" stroke="#C77700" stroke-width="3" class="dot"/>
+  <text x="420" y="332" text-anchor="middle" class="lbl">LARAVEL</text>
+</g>
+<g class="st" style="animation-delay:1.14s">
+  <circle cx="600" cy="296" r="7" fill="none" stroke="#C77700" stroke-width="3" class="dot"/>
+  <text x="600" y="332" text-anchor="middle" class="lbl">VUE</text>
+</g>
+<g class="st" style="animation-delay:1.32s">
+  <circle cx="780" cy="296" r="7" fill="none" stroke="#C77700" stroke-width="3" class="dot"/>
+  <text x="780" y="332" text-anchor="middle" class="lbl">NEXT.JS</text>
+</g>
+<g class="st" style="animation-delay:1.50s">
+  <circle cx="960" cy="296" r="7" fill="none" stroke="#C77700" stroke-width="3" class="dot"/>
+  <text x="960" y="332" text-anchor="middle" class="lbl">GO</text>
+</g>
+<g class="st" style="animation-delay:1.68s">
+  <circle cx="1140" cy="296" r="9" fill="#C77700" stroke="#C77700" stroke-width="3" class="dot"/>
+  <text x="1140" y="332" text-anchor="end" class="lbl" fill="#C77700">NEXT STOP</text>
+</g>
+<g class="train"><rect x="37" y="289" width="46" height="14" rx="7" fill="#1F2328"/><rect x="71" y="293" width="6" height="6" rx="2" fill="#C77700"/></g>
+</svg>

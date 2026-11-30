@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430" role="img" aria-label="Tech stack as a transit map: frontend, backend and data lines meeting at a full-stack interchange">
+<title>Tech stack as a transit map: frontend, backend and data lines meeting at a full-stack interchange</title>
+<style>
+.lbl{font:500 14px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;fill:#1F2328}
+.leg{font:600 11px ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace;fill:#656D76;letter-spacing:1.5px}
+.big{font:800 13px ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace;fill:#1F2328;letter-spacing:2px}
+.draw{stroke-dasharray:1;animation:draw 1.5s cubic-bezier(.6,0,.2,1) both}
+@keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+.st{animation:pop .45s cubic-bezier(.3,1.6,.5,1) both;transform-box:fill-box;transform-origin:center}
+@keyframes pop{from{opacity:0;transform:scale(.2)}}
+.rise{animation:rise .6s ease-out both}@keyframes rise{from{opacity:0;transform:translateY(6px)}}
+.ring{animation:ring 2.4s 2s ease-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes ring{from{opacity:.7;transform:scale(1)}to{opacity:0;transform:scale(2.4)}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<path d="M900 215 H1130" fill="none" stroke="#D8DEE4" stroke-width="12" stroke-linecap="round"/>
+<path d="M900 215 H1130" fill="none" stroke="#1F2328" stroke-width="12" stroke-linecap="round" pathLength="1" class="draw" style="animation-delay:1.4s"/>
+<path d="M70 95 H780 L900 215" fill="none" stroke="#D8DEE4" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M70 95 H780 L900 215" fill="none" stroke="#0A84A8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" pathLength="1" class="draw" style="animation-delay:0.20s"/>
+<g class="rise" style="animation-delay:0.20s"><circle cx="42" cy="95" r="15" fill="#0A84A8"/>
+<text x="42" y="100" text-anchor="middle" style="font:800 14px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;fill:#F6F8FA">F</text></g>
+<g class="st" style="animation-delay:0.50s"><circle cx="130" cy="95" r="7" fill="#F6F8FA" stroke="#0A84A8" stroke-width="3.5"/></g>
+<text x="130" y="75" text-anchor="middle" class="lbl rise" style="animation-delay:0.50s">HTML/CSS</text>
+<g class="st" style="animation-delay:0.62s"><circle cx="252" cy="95" r="7" fill="#F6F8FA" stroke="#0A84A8" stroke-width="3.5"/></g>
+<text x="252" y="75" text-anchor="middle" class="lbl rise" style="animation-delay:0.62s">JavaScript</text>
+<g class="st" style="animation-delay:0.74s"><circle cx="374" cy="95" r="7" fill="#F6F8FA" stroke="#0A84A8" stroke-width="3.5"/></g>
+<text x="374" y="75" text-anchor="middle" class="lbl rise" style="animation-delay:0.74s">TypeScript</text>
+<g class="st" style="animation-delay:0.86s"><circle cx="496" cy="95" r="7" fill="#F6F8FA" stroke="#0A84A8" stroke-width="3.5"/></g>
+<text x="496" y="75" text-anchor="middle" class="lbl rise" style="animation-delay:0.86s">React</text>
+<g class="st" style="animation-delay:0.98s"><circle cx="618" cy="95" r="7" fill="#F6F8FA" stroke="#0A84A8" stroke-width="3.5"/></g>
+<text x="618" y="75" text-anchor="middle" class="lbl rise" style="animation-delay:0.98s">Next.js</text>
+<g class="st" style="animation-delay:1.10s"><circle cx="740" cy="95" r="7" fill="#F6F8FA" stroke="#0A84A8" stroke-width="3.5"/></g>
+<text x="740" y="75" text-anchor="middle" class="lbl rise" style="animation-delay:1.10s">Tailwind</text>
+<circle r="6" fill="#1F2328" opacity=".9"><animateMotion dur="7s" begin="2.2s" repeatCount="indefinite" path="M70 95 H780 L900 215" calcMode="spline" keyTimes="0;1" keySplines=".45 0 .55 1" fill="freeze"/></circle>
+<path d="M70 215 H900" fill="none" stroke="#D8DEE4" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M70 215 H900" fill="none" stroke="#C77700" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" pathLength="1" class="draw" style="animation-delay:0.45s"/>
+<g class="rise" style="animation-delay:0.45s"><circle cx="42" cy="215" r="15" fill="#C77700"/>
+<text x="42" y="220" text-anchor="middle" style="font:800 14px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;fill:#F6F8FA">B</text></g>
+<g class="st" style="animation-delay:0.75s"><circle cx="130" cy="215" r="7" fill="#F6F8FA" stroke="#C77700" stroke-width="3.5"/></g>
+<text x="130" y="195" text-anchor="middle" class="lbl rise" style="animation-delay:0.75s">PHP</text>
+<g class="st" style="animation-delay:0.87s"><circle cx="252" cy="215" r="7" fill="#F6F8FA" stroke="#C77700" stroke-width="3.5"/></g>
+<text x="252" y="195" text-anchor="middle" class="lbl rise" style="animation-delay:0.87s">Laravel</text>
+<g class="st" style="animation-delay:0.99s"><circle cx="374" cy="215" r="7" fill="#F6F8FA" stroke="#C77700" stroke-width="3.5"/></g>
+<text x="374" y="195" text-anchor="middle" class="lbl rise" style="animation-delay:0.99s">Node.js</text>
+<g class="st" style="animation-delay:1.11s"><circle cx="496" cy="215" r="7" fill="#F6F8FA" stroke="#C77700" stroke-width="3.5"/></g>
+<text x="496" y="195" text-anchor="middle" class="lbl rise" style="animation-delay:1.11s">Express</text>
+<g class="st" style="animation-delay:1.23s"><circle cx="618" cy="215" r="7" fill="#F6F8FA" stroke="#C77700" stroke-width="3.5"/></g>
+<text x="618" y="195" text-anchor="middle" class="lbl rise" style="animation-delay:1.23s">Go</text>
+<g class="st" style="animation-delay:1.35s"><circle cx="740" cy="215" r="7" fill="#F6F8FA" stroke="#C77700" stroke-width="3.5"/></g>
+<text x="740" y="195" text-anchor="middle" class="lbl rise" style="animation-delay:1.35s">REST APIs</text>
+<circle r="6" fill="#1F2328" opacity=".9"><animateMotion dur="8.3s" begin="2.9000000000000004s" repeatCount="indefinite" path="M70 215 H900" calcMode="spline" keyTimes="0;1" keySplines=".45 0 .55 1" fill="freeze"/></circle>
+<path d="M70 335 H780 L900 215" fill="none" stroke="#D8DEE4" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M70 335 H780 L900 215" fill="none" stroke="#CF3B3B" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" pathLength="1" class="draw" style="animation-delay:0.70s"/>
+<g class="rise" style="animation-delay:0.70s"><circle cx="42" cy="335" r="15" fill="#CF3B3B"/>
+<text x="42" y="340" text-anchor="middle" style="font:800 14px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;fill:#F6F8FA">D</text></g>
+<g class="st" style="animation-delay:1.00s"><circle cx="130" cy="335" r="7" fill="#F6F8FA" stroke="#CF3B3B" stroke-width="3.5"/></g>
+<text x="130" y="367" text-anchor="middle" class="lbl rise" style="animation-delay:1.00s">MySQL</text>
+<g class="st" style="animation-delay:1.12s"><circle cx="252" cy="335" r="7" fill="#F6F8FA" stroke="#CF3B3B" stroke-width="3.5"/></g>
+<text x="252" y="367" text-anchor="middle" class="lbl rise" style="animation-delay:1.12s">PostgreSQL</text>
+<g class="st" style="animation-delay:1.24s"><circle cx="374" cy="335" r="7" fill="#F6F8FA" stroke="#CF3B3B" stroke-width="3.5"/></g>
+<text x="374" y="367" text-anchor="middle" class="lbl rise" style="animation-delay:1.24s">Supabase</text>
+<g class="st" style="animation-delay:1.36s"><circle cx="496" cy="335" r="7" fill="#F6F8FA" stroke="#CF3B3B" stroke-width="3.5"/></g>
+<text x="496" y="367" text-anchor="middle" class="lbl rise" style="animation-delay:1.36s">Firebase</text>
+<g class="st" style="animation-delay:1.48s"><circle cx="618" cy="335" r="7" fill="#F6F8FA" stroke="#CF3B3B" stroke-width="3.5"/></g>
+<text x="618" y="367" text-anchor="middle" class="lbl rise" style="animation-delay:1.48s">Docker</text>
+<g class="st" style="animation-delay:1.60s"><circle cx="740" cy="335" r="7" fill="#F6F8FA" stroke="#CF3B3B" stroke-width="3.5"/></g>
+<text x="740" y="367" text-anchor="middle" class="lbl rise" style="animation-delay:1.60s">Git</text>
+<circle r="6" fill="#1F2328" opacity=".9"><animateMotion dur="9.6s" begin="3.6s" repeatCount="indefinite" path="M70 335 H780 L900 215" calcMode="spline" keyTimes="0;1" keySplines=".45 0 .55 1" fill="freeze"/></circle>
+<circle cx="900" cy="215" r="20" fill="none" stroke="#1F2328" stroke-width="2" class="ring"/>
+<circle cx="900" cy="215" r="18" fill="#F6F8FA" stroke="#1F2328" stroke-width="5"/>
+<text x="930" y="255" class="big rise" style="animation-delay:1.6s">FULL STACK</text>
+<text x="930" y="273" class="leg rise" style="animation-delay:1.7s">INTERCHANGE</text>
+<circle cx="1130" cy="215" r="11" fill="#1F2328" class="st" style="animation-delay:2s"/>
+<text x="1130" y="169" text-anchor="end" class="big rise" style="animation-delay:2.1s">NEXT</text>
+<text x="1130" y="191" text-anchor="end" class="lbl rise" style="animation-delay:2.1s">System design</text>
+<g transform="translate(70 408)"><rect width="22" height="6" y="-5" rx="3" fill="#0A84A8"/><text x="32" y="1" class="leg">F · FRONTEND</text></g><g transform="translate(260 408)"><rect width="22" height="6" y="-5" rx="3" fill="#C77700"/><text x="32" y="1" class="leg">B · BACKEND</text></g><g transform="translate(450 408)"><rect width="22" height="6" y="-5" rx="3" fill="#CF3B3B"/><text x="32" y="1" class="leg">D · DATA &amp; OPS</text></g>
+</svg>
