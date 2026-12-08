@@ -13,7 +13,7 @@
 @media (prefers-reduced-motion: reduce){*{animation:none!important}}
 </style>
 <text x="60" y="40" class="ttl">RIDERSHIP</text>
-<text x="190" y="40" class="cap">WEEKLY CONTRIBUTIONS · LAST 12 MONTHS · UPDATED 2026-12-07</text>
+<text x="190" y="40" class="cap">WEEKLY CONTRIBUTIONS · LAST 12 MONTHS · UPDATED 2026-12-08</text>
 <g class="rise" style="animation-delay:0.10s"><text x="60" y="120" class="num">664</text><text x="60" y="146" class="cap">CONTRIBUTIONS / 12 MO</text></g>
 <g class="rise" style="animation-delay:0.20s"><text x="280" y="120" class="num">46</text><text x="280" y="146" class="cap">PUBLIC REPOS</text></g>
 <g class="rise" style="animation-delay:0.30s"><text x="60" y="224" class="num">4</text><text x="60" y="250" class="cap">STARS EARNED</text></g>
