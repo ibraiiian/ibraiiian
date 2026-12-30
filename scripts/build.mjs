@@ -47,7 +47,10 @@ for (const [name, [draw, w, d, x, y, t]] of Object.entries(plots)) {
   const s = sheet(), size = 480, u = Math.min(size / ((w + d) * 0.866), 62), top = name === 'wifi' ? 5.6 : name === 'brain' ? 3 : 2.2;
   const H = (w + d) * 0.5 * u + top * u * (name === 'wifi' ? 0.86 : 0.95) + 0.4 * u;
   const W = world(size / 2 + ((d - w) * 0.866 * u) / 2, H - (w + d) * 0.5 * u - 0.38 * u, u);
-  save(name, { w: size, h: Math.round(H), s, title: t, css, body: ground(W, w, d) + draw(W, s, x, y) });
+  const body = ground(W, w, d) + draw(W, s, x, y);
+  save(name, { w: size, h: Math.round(H), s, title: t, css, body });
+  // Phones get extra room below, so the text beside a building does not slip under it.
+  save(`${name}-narrow`, { w: size, h: 680, s, title: t, css, body });
 }
 
 /* tools behind lit windows */

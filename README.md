@@ -7,7 +7,7 @@
 
 ## The buildings
 
-<a href="https://github.com/ibraiiian/tetra-engine"><img align="left" alt="" src="assets/tetra.svg" width="170"></a>
+<a href="https://github.com/ibraiiian/tetra-engine"><picture><source media="(max-width: 640px)" srcset="assets/tetra-narrow.svg"><img align="left" alt="" src="assets/tetra.svg" width="170"></picture></a>
 
 ### [Tetra Engine](https://github.com/ibraiiian/tetra-engine)
 
@@ -17,7 +17,7 @@ Reads warehouse orders, picks the smallest carton that fits by volume and weight
 
 <br clear="left">
 
-<a href="https://github.com/ibraiiian/K-mate"><img align="left" alt="" src="assets/kmate.svg" width="170"></a>
+<a href="https://github.com/ibraiiian/K-mate"><picture><source media="(max-width: 640px)" srcset="assets/kmate-narrow.svg"><img align="left" alt="" src="assets/kmate.svg" width="170"></picture></a>
 
 ### [K-Mate](https://github.com/ibraiiian/K-mate)
 
@@ -27,7 +27,7 @@ Point of sale for building-material stores: stock, receipts, profit reports and 
 
 <br clear="left">
 
-<a href="https://github.com/ibraiiian/flash-sale-war-engine"><img align="left" alt="" src="assets/flash.svg" width="170"></a>
+<a href="https://github.com/ibraiiian/flash-sale-war-engine"><picture><source media="(max-width: 640px)" srcset="assets/flash-narrow.svg"><img align="left" alt="" src="assets/flash.svg" width="170"></picture></a>
 
 ### [Flash Sale Engine](https://github.com/ibraiiian/flash-sale-war-engine)
 
@@ -37,7 +37,7 @@ Point of sale for building-material stores: stock, receipts, profit reports and 
 
 <br clear="left">
 
-<a href="https://github.com/ibraiiian/Mikrotik-Api"><img align="left" alt="" src="assets/wifi.svg" width="170"></a>
+<a href="https://github.com/ibraiiian/Mikrotik-Api"><picture><source media="(max-width: 640px)" srcset="assets/wifi-narrow.svg"><img align="left" alt="" src="assets/wifi.svg" width="170"></picture></a>
 
 ### [WiFi Attendance](https://github.com/ibraiiian/Mikrotik-Api)
 
@@ -47,7 +47,7 @@ Staff log in to the office hotspot and get marked present. The app checks the ro
 
 <br clear="left">
 
-<a href="https://github.com/ibraiiian/ibrasecondbrain"><img align="left" alt="" src="assets/brain.svg" width="170"></a>
+<a href="https://github.com/ibraiiian/ibrasecondbrain"><picture><source media="(max-width: 640px)" srcset="assets/brain-narrow.svg"><img align="left" alt="" src="assets/brain.svg" width="170"></picture></a>
 
 ### [IbraBrain](https://github.com/ibraiiian/ibrasecondbrain)
 
