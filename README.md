@@ -1,105 +1,78 @@
-<a href="https://github.com/ibraiiian">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-    <img alt="Ibrahim Bahaly — full-stack developer. Laravel, Go, Vue and Next.js." src="assets/header-light.svg" width="100%">
-  </picture>
-</a>
-
-<a href="mailto:ibrahim@digitech.id">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/pass-dark.svg">
-    <img alt="Boarding pass for recruiters: full-stack developer based in Indonesia, 2+ years, Laravel, Go, Vue, Next.js, open to full-time and freelance" src="assets/pass-light.svg" width="100%">
-  </picture>
-</a>
-
-<p>
-  <b>Hiring?</b> The gate is my inbox: <a href="mailto:ibrahim@digitech.id"><b>ibrahim@digitech.id</b></a><br>
-  <a href="https://instagram.com/ibrabahaly">Instagram</a> ·
-  <a href="https://tiktok.com/@Ibrabramss">TikTok</a> ·
-  <a href="https://digitech-id.vercel.app">DigiTech.id</a>
-</p>
-
-<br>
-
-<img alt="Departures board of selected projects" src="assets/board.svg" width="100%">
-
-<sub>Tap a destination for the trip notes.</sub>
-
-<details>
-<summary><b>K-Mate</b> &nbsp;·&nbsp; point of sale for building-material stores</summary>
-<br>
-
-Cashier, inventory, transaction history and financial reports for a building-materials shop, plus an AI assistant the owner can ask about the business. Vue on the front, Go behind it.
-
-→ [ibraiiian/K-mate](https://github.com/ibraiiian/K-mate)
-</details>
-
-<details>
-<summary><b>Tetra Engine</b> &nbsp;·&nbsp; carton recommendation for a warehouse system</summary>
-<br>
-
-A scheduler-driven Go service that pulls order data from a WMS API, picks the best carton for each order and pushes the result back without anyone touching it.
-
-→ [ibraiiian/tetra-engine](https://github.com/ibraiiian/tetra-engine)
-</details>
-
-<details>
-<summary><b>WiFi Attendance</b> &nbsp;·&nbsp; clock-in by joining the office hotspot</summary>
-<br>
-
-Employees are marked present when they log in to the MikroTik hotspot. Laravel 12 talks to RouterOS over its API; Tailwind for the dashboard.
-
-→ [ibraiiian/Mikrotik-Api](https://github.com/ibraiiian/Mikrotik-Api)
-</details>
-
-<details>
-<summary><b>IbraBrain</b> &nbsp;·&nbsp; a second brain for notes, docs and everything else</summary>
-<br>
-
-Personal knowledge base for the things I'd otherwise forget: notes, documents, coursework. Built with Next.js.
-
-→ [Live](https://ibrasecondbrain.vercel.app) · [ibraiiian/ibrasecondbrain](https://github.com/ibraiiian/ibrasecondbrain)
-</details>
-
-<details>
-<summary><b>Jujurly Mood</b> &nbsp;·&nbsp; upload a selfie, get your mood read</summary>
-<br>
-
-A 3 a.m. side project: an AI reads your facial expression and tells you your vibe, honestly.
-
-→ [Live](https://jujurly-mood.vercel.app) · [ibraiiian/Jujurly-Mood](https://github.com/ibraiiian/Jujurly-Mood)
-</details>
-
-<details>
-<summary><b>MRT Schedules</b> &nbsp;·&nbsp; station and timetable API in Go</summary>
-<br>
-
-A modular Go API for MRT stations and schedules, the project that gave this page its theme.
-
-→ [ibraiiian/mrt-schudules](https://github.com/ibraiiian/mrt-schudules)
-</details>
-
-<br>
-
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/workflow-dark.svg">
-  <img alt="Workflow: brief, plan and build with Claude Code, test, then ship to Vercel" src="assets/workflow-light.svg" width="100%">
+  <source media="(max-width: 640px)" srcset="assets/town-narrow.svg">
+  <img alt="Ibrahim Bahaly, full-stack developer in Indonesia. I build software for shops, warehouses and offices. Open to full-time and freelance work." src="assets/town-wide.svg" width="100%">
 </picture>
 
-<sub>I pair with <a href="https://claude.com/claude-code">Claude Code</a> for planning and building. I still read every diff, write the tests and own what ships.</sub>
+**Hiring?** Write to me at [ibrahim@digitech.id](mailto:ibrahim@digitech.id). You can also find me on [Instagram](https://instagram.com/ibrabahaly), [TikTok](https://tiktok.com/@Ibrabramss) and [DigiTech.id](https://digitech-id.vercel.app).
 
-<br><br>
+## The buildings
+
+<a href="https://github.com/ibraiiian/tetra-engine"><picture><source media="(max-width: 640px)" srcset="assets/tetra-narrow.svg"><img align="left" alt="" src="assets/tetra.svg" width="170"></picture></a>
+
+### [Tetra Engine](https://github.com/ibraiiian/tetra-engine)
+
+Reads warehouse orders, picks the smallest carton that fits by volume and weight, and sends the answer back.
+
+**Go, MySQL, Docker**
+
+<br clear="left">
+
+<a href="https://github.com/ibraiiian/K-mate"><picture><source media="(max-width: 640px)" srcset="assets/kmate-narrow.svg"><img align="left" alt="" src="assets/kmate.svg" width="170"></picture></a>
+
+### [K-Mate](https://github.com/ibraiiian/K-mate)
+
+Point of sale for building-material stores: stock, receipts, profit reports and an AI assistant.
+
+**Vue, Go, MySQL**
+
+<br clear="left">
+
+<a href="https://github.com/ibraiiian/flash-sale-war-engine"><picture><source media="(max-width: 640px)" srcset="assets/flash-narrow.svg"><img align="left" alt="" src="assets/flash.svg" width="170"></picture></a>
+
+### [Flash Sale Engine](https://github.com/ibraiiian/flash-sale-war-engine)
+
+200 people check out at once, 10 items in stock. Exactly 10 orders go through. Auto-restock is next.
+
+**Rust, PostgreSQL**
+
+<br clear="left">
+
+<a href="https://github.com/ibraiiian/Mikrotik-Api"><picture><source media="(max-width: 640px)" srcset="assets/wifi-narrow.svg"><img align="left" alt="" src="assets/wifi.svg" width="170"></picture></a>
+
+### [WiFi Attendance](https://github.com/ibraiiian/Mikrotik-Api)
+
+Staff log in to the office hotspot and get marked present. The app checks the router every minute.
+
+**Laravel, MikroTik API, MySQL**
+
+<br clear="left">
+
+<a href="https://github.com/ibraiiian/ibrasecondbrain"><picture><source media="(max-width: 640px)" srcset="assets/brain-narrow.svg"><img align="left" alt="" src="assets/brain.svg" width="170"></picture></a>
+
+### [IbraBrain](https://github.com/ibraiiian/ibrasecondbrain)
+
+A second brain for the things I would otherwise forget: notes, documents and AI prompts.
+
+**Next.js, TypeScript, Firebase**
+
+<br clear="left">
+
+More to see: [Jujurly Mood](https://github.com/ibraiiian/Jujurly-Mood), an AI that reads your mood from a selfie, [Tarkib UI](https://github.com/ibraiiian/Tarkib-UI), React components to copy and paste, and [MRT Schedules](https://github.com/ibraiiian/mrt-schudules), a station and timetable API in Go.
+
+## What I build with
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/routes-dark.svg">
-  <img alt="Tech stack as a transit map: frontend, backend and data lines meeting at a full-stack interchange" src="assets/routes-light.svg" width="100%">
+  <source media="(max-width: 640px)" srcset="assets/tools-narrow.svg">
+  <img alt="Frontend: TypeScript, React, Next.js, Vue, Tailwind CSS. Backend: PHP, Laravel, Go, Rust, Node.js, Express. Data and ops: MySQL, PostgreSQL, Firebase, Supabase, Docker, Git." src="assets/tools-wide.svg" width="100%">
 </picture>
 
-<br><br>
+I pair with [Claude Code](https://claude.com/claude-code) for planning and building. I still read every diff, write the tests and own what ships.
+
+## The last 12 months
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/ridership-dark.svg">
-  <img alt="Contribution and language stats, refreshed daily" src="assets/ridership-light.svg" width="100%">
+  <source media="(max-width: 640px)" srcset="assets/stats-narrow.svg">
+  <img alt="GitHub contributions by week and main languages, refreshed daily" src="assets/stats-wide.svg" width="100%">
 </picture>
 
-<sub>Every graphic here is a hand-written SVG. Ridership is rebuilt daily by a GitHub Action from live data. See <a href="scripts">scripts/</a>.</sub>
+<sub>Every graphic here is drawn by code in <a href="scripts">scripts/</a>. The numbers refresh daily.</sub>
