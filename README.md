@@ -3,7 +3,7 @@
   <img alt="Ibrahim Bahaly, full-stack developer in Indonesia. I build software for shops, warehouses and offices. Open to full-time and freelance work." src="assets/town-wide.svg" width="100%">
 </picture>
 
-Find me on [Instagram](https://instagram.com/ibrabahaly) and [TikTok](https://tiktok.com/@Ibrabramss).
+**Hiring?** Write to me at [ibrahimbahaly@gmail.com](mailto:ibrahimbahaly@gmail.com). You can also find me on [Instagram](https://instagram.com/ibrabahaly) and [TikTok](https://tiktok.com/@Ibrabramss).
 
 ## The buildings
 
